@@ -6,7 +6,15 @@
     <description>New articles from the member journals of the Replication Journal Federation.</description>
     <language>en</language>
     <atom:link href="https://forrt.org/rjf/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 26 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Measuring Unemployment Insurance Generosity. A Replication of Pallage et al. (Political Analysis, 2013)</title>
+      <link>https://doi.org/10.18718/81781.67</link>
+      <guid isPermaLink="false">10.18718/81781.67</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Journal of Comments and Replications in Economics</category>
+      <description>Fernando Barros Jr., Marcos J. Ribeiro, César F. Sousa · Journal of Comments and Replications in Economics</description>
+    </item>
     <item>
       <title>Is GenAI helpful for writing? A re-analysis using robust Bayesian meta-analysis (RoBMA)</title>
       <link>https://doi.org/10.21468/jrobustrep.7-rr1</link>
@@ -398,14 +406,6 @@
       <pubDate>Sat, 01 Mar 2025 12:00:00 +0000</pubDate>
       <category>ReScience C</category>
       <description>Disha Maheshwari · ReScience C · Replication</description>
-    </item>
-    <item>
-      <title>[Re] When Does Label Smoothing Help?</title>
-      <link>https://doi.org/10.5281/zenodo.14953654</link>
-      <guid isPermaLink="false">10.5281/zenodo.14953654</guid>
-      <pubDate>Sat, 01 Feb 2025 12:00:00 +0000</pubDate>
-      <category>ReScience C</category>
-      <description>Sven Dominik Wagner, Yann Philipp Kurowski, Leonhard Moritz Holländer, Tobias Uelwer · ReScience C · Replication</description>
     </item>
   </channel>
 </rss>

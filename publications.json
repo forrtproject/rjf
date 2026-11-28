@@ -9,6 +9,19 @@
  },
  "publications": [
   {
+   "journal": "jcre",
+   "title": "Measuring Unemployment Insurance Generosity. A Replication of Pallage et al. (Political Analysis, 2013)",
+   "authors": [
+    "Fernando Barros Jr.",
+    "Marcos J. Ribeiro",
+    "César F. Sousa"
+   ],
+   "date": "2026-11-27",
+   "doi": "10.18718/81781.67",
+   "url": "https://doi.org/10.18718/81781.67",
+   "type": null
+  },
+  {
    "journal": "jrr",
    "title": "Is GenAI helpful for writing? A re-analysis using robust Bayesian meta-analysis (RoBMA)",
    "authors": [
