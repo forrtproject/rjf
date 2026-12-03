@@ -6,7 +6,15 @@
     <description>New articles from the member journals of the Replication Journal Federation.</description>
     <language>en</language>
     <atom:link href="https://forrt.org/rjf/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Targeting High-Ability Entrepreneurs A Replication of Hussam, Rigol and Roth (American Economic Review, 2022) and a Test for Gender Heterogeneity in Returns</title>
+      <link>https://doi.org/10.18718/81781.68</link>
+      <guid isPermaLink="false">10.18718/81781.68</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Journal of Comments and Replications in Economics</category>
+      <description>Isabella Masetto, Diego Ubfal · Journal of Comments and Replications in Economics</description>
+    </item>
     <item>
       <title>Measuring Unemployment Insurance Generosity. A Replication of Pallage et al. (Political Analysis, 2013)</title>
       <link>https://doi.org/10.18718/81781.67</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 01 Apr 2025 12:00:00 +0000</pubDate>
       <category>ReScience C</category>
       <description>Luc Caspar, Roger K. Moore · ReScience C · Replication</description>
-    </item>
-    <item>
-      <title>[Re] BiRT: Bio-inspired Replay in Vision Transformers for Continual Learning</title>
-      <link>https://doi.org/10.5281/zenodo.14964875</link>
-      <guid isPermaLink="false">10.5281/zenodo.14964875</guid>
-      <pubDate>Sat, 01 Mar 2025 12:00:00 +0000</pubDate>
-      <category>ReScience C</category>
-      <description>Disha Maheshwari · ReScience C · Replication</description>
     </item>
   </channel>
 </rss>
