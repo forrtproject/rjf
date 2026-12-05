@@ -9,6 +9,17 @@
  },
  "publications": [
   {
+   "journal": "jrr",
+   "title": "Can GenAI boost writing scores? Another robust Bayesian meta-analysis (RoBMA) of writing ability",
+   "authors": [
+    "Shawn Hemelstrand"
+   ],
+   "date": "2026-12-04",
+   "doi": "10.21468/jrobustrep.8-rr1",
+   "url": "https://doi.org/10.21468/jrobustrep.8-rr1",
+   "type": null
+  },
+  {
    "journal": "jcre",
    "title": "Targeting High-Ability Entrepreneurs A Replication of Hussam, Rigol and Roth (American Economic Review, 2022) and a Test for Gender Heterogeneity in Returns",
    "authors": [

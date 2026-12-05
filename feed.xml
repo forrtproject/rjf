@@ -6,7 +6,15 @@
     <description>New articles from the member journals of the Replication Journal Federation.</description>
     <language>en</language>
     <atom:link href="https://forrt.org/rjf/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can GenAI boost writing scores? Another robust Bayesian meta-analysis (RoBMA) of writing ability</title>
+      <link>https://doi.org/10.21468/jrobustrep.8-rr1</link>
+      <guid isPermaLink="false">10.21468/jrobustrep.8-rr1</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Journal of Robustness Reports</category>
+      <description>Shawn Hemelstrand · Journal of Robustness Reports</description>
+    </item>
     <item>
       <title>Targeting High-Ability Entrepreneurs A Replication of Hussam, Rigol and Roth (American Economic Review, 2022) and a Test for Gender Heterogeneity in Returns</title>
       <link>https://doi.org/10.18718/81781.68</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 01 Apr 2025 12:00:00 +0000</pubDate>
       <category>ReScience C</category>
       <description>Rochana R. Obadage, Kumushini Thennakoon, Sarah M. Rajtmajer, Jian Wu · ReScience C · Replication</description>
-    </item>
-    <item>
-      <title>[Re] An anatomically constrained neural network model of fear conditioning</title>
-      <link>https://doi.org/10.5281_zenodo.11077385</link>
-      <guid isPermaLink="false">10.5281_zenodo.11077385</guid>
-      <pubDate>Tue, 01 Apr 2025 12:00:00 +0000</pubDate>
-      <category>ReScience C</category>
-      <description>Luc Caspar, Roger K. Moore · ReScience C · Replication</description>
     </item>
   </channel>
 </rss>
