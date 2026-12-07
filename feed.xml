@@ -24,12 +24,28 @@
       <description>Isabella Masetto, Diego Ubfal · Journal of Comments and Replications in Economics</description>
     </item>
     <item>
+      <title>Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys</title>
+      <link>https://doi.org/10.17879/replicationresearch-2026-9580</link>
+      <guid isPermaLink="false">10.17879/replicationresearch-2026-9580</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Replication Research</category>
+      <description>Benjamin Schimke, Silvia Annen, Melanie Hochmuth · Replication Research · Reproductions (same data)</description>
+    </item>
+    <item>
       <title>Measuring Unemployment Insurance Generosity. A Replication of Pallage et al. (Political Analysis, 2013)</title>
       <link>https://doi.org/10.18718/81781.67</link>
       <guid isPermaLink="false">10.18718/81781.67</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
       <category>Journal of Comments and Replications in Economics</category>
       <description>Fernando Barros Jr., Marcos J. Ribeiro, César F. Sousa · Journal of Comments and Replications in Economics</description>
+    </item>
+    <item>
+      <title>Are Redundant Labels Helpful during Category Learning? Replication of Lupyan, Rakison, and McClelland (2007)</title>
+      <link>https://doi.org/10.17879/replicationresearch-2026-9615</link>
+      <guid isPermaLink="false">10.17879/replicationresearch-2026-9615</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Replication Research</category>
+      <description>Caroline Kaicher, Ellen M Markman, Laura Gwilliams · Replication Research · Replications (different data)</description>
     </item>
     <item>
       <title>Is GenAI helpful for writing? A re-analysis using robust Bayesian meta-analysis (RoBMA)</title>
@@ -390,22 +406,6 @@
       <pubDate>Wed, 16 Apr 2025 12:00:00 +0000</pubDate>
       <category>Journal of Robustness Reports</category>
       <description>František Bartoš, Alexandra Sarafoglou, Balazs Aczel, Suzanne Hoogeveen, Chris Chambers, Eric-Jan Wagenmakers · Journal of Robustness Reports</description>
-    </item>
-    <item>
-      <title>[Re] The Discriminative Kalman Filter for Bayesian Filtering with Nonlinear and Non-Gaussian Observation Models</title>
-      <link>https://doi.org/10.5281/zenodo.15172014</link>
-      <guid isPermaLink="false">10.5281/zenodo.15172014</guid>
-      <pubDate>Tue, 01 Apr 2025 12:00:00 +0000</pubDate>
-      <category>ReScience C</category>
-      <description>Josue Casco-Rodriguez, Caleb Kemere, Richard G. Baraniuk · ReScience C · Replication</description>
-    </item>
-    <item>
-      <title>[Re] Network Deconvolution</title>
-      <link>https://doi.org/10.5281/zenodo.15321683</link>
-      <guid isPermaLink="false">10.5281/zenodo.15321683</guid>
-      <pubDate>Tue, 01 Apr 2025 12:00:00 +0000</pubDate>
-      <category>ReScience C</category>
-      <description>Rochana R. Obadage, Kumushini Thennakoon, Sarah M. Rajtmajer, Jian Wu · ReScience C · Replication</description>
     </item>
   </channel>
 </rss>
