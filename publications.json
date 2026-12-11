@@ -9,6 +9,30 @@
  },
  "publications": [
   {
+   "journal": "jcre",
+   "title": "Giving in Dictator Games When the Recipient is a Charity. A Reply to Neumann and von Blanckenburg (Journal of Comments and Replications in Economics, 2026)",
+   "authors": [
+    "Jeffrey A. Livingston",
+    "Rustam Rasulmukhamedov"
+   ],
+   "date": "2026-12-09",
+   "doi": "10.18718/81781.70",
+   "url": "https://doi.org/10.18718/81781.70",
+   "type": null
+  },
+  {
+   "journal": "jcre",
+   "title": "Giving in Dictator Games When the Recipient is a Charity. A Replication of Livingston and Rasulmukhamedov (Journal of Economic Behavior & Organization, 2023)",
+   "authors": [
+    "Philipp Neumann",
+    "von Blanckenburg Korbinian"
+   ],
+   "date": "2026-12-09",
+   "doi": "10.18718/81781.69",
+   "url": "https://doi.org/10.18718/81781.69",
+   "type": null
+  },
+  {
    "journal": "jrr",
    "title": "Can GenAI boost writing scores? Another robust Bayesian meta-analysis (RoBMA) of writing ability",
    "authors": [

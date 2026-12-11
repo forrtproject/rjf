@@ -6,7 +6,23 @@
     <description>New articles from the member journals of the Replication Journal Federation.</description>
     <language>en</language>
     <atom:link href="https://forrt.org/rjf/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Giving in Dictator Games When the Recipient is a Charity. A Reply to Neumann and von Blanckenburg (Journal of Comments and Replications in Economics, 2026)</title>
+      <link>https://doi.org/10.18718/81781.70</link>
+      <guid isPermaLink="false">10.18718/81781.70</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Journal of Comments and Replications in Economics</category>
+      <description>Jeffrey A. Livingston, Rustam Rasulmukhamedov · Journal of Comments and Replications in Economics</description>
+    </item>
+    <item>
+      <title>Giving in Dictator Games When the Recipient is a Charity. A Replication of Livingston and Rasulmukhamedov (Journal of Economic Behavior &amp; Organization, 2023)</title>
+      <link>https://doi.org/10.18718/81781.69</link>
+      <guid isPermaLink="false">10.18718/81781.69</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Journal of Comments and Replications in Economics</category>
+      <description>Philipp Neumann, von Blanckenburg Korbinian · Journal of Comments and Replications in Economics</description>
+    </item>
     <item>
       <title>Can GenAI boost writing scores? Another robust Bayesian meta-analysis (RoBMA) of writing ability</title>
       <link>https://doi.org/10.21468/jrobustrep.8-rr1</link>
@@ -390,22 +406,6 @@
       <pubDate>Mon, 05 May 2025 12:00:00 +0000</pubDate>
       <category>Journal of Comments and Replications in Economics</category>
       <description>Beatrice Baaba Tawiah, Valentin Schiele · Journal of Comments and Replications in Economics</description>
-    </item>
-    <item>
-      <title>The Slave Trade and the Origins of Mistrust in Africa. A Replication Study of Nunn and Wantchekon (2011)</title>
-      <link>https://doi.org/10.18718/81781.40</link>
-      <guid isPermaLink="false">10.18718/81781.40</guid>
-      <pubDate>Wed, 16 Apr 2025 12:00:00 +0000</pubDate>
-      <category>Journal of Comments and Replications in Economics</category>
-      <description>Giulio Zanella · Journal of Comments and Replications in Economics</description>
-    </item>
-    <item>
-      <title>Introducing the Journal of Robustness Reports</title>
-      <link>https://doi.org/10.21468/jrobustrep.0-editorial</link>
-      <guid isPermaLink="false">10.21468/jrobustrep.0-editorial</guid>
-      <pubDate>Wed, 16 Apr 2025 12:00:00 +0000</pubDate>
-      <category>Journal of Robustness Reports</category>
-      <description>František Bartoš, Alexandra Sarafoglou, Balazs Aczel, Suzanne Hoogeveen, Chris Chambers, Eric-Jan Wagenmakers · Journal of Robustness Reports</description>
     </item>
   </channel>
 </rss>
