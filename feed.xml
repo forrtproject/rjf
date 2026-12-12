@@ -6,7 +6,15 @@
     <description>New articles from the member journals of the Replication Journal Federation.</description>
     <language>en</language>
     <atom:link href="https://forrt.org/rjf/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Yellow Vests, Pessimistic Beliefs, and Carbon Tax Aversion. A Comment on Douenne and Fabre (American Economic Journal: Economic Policy, 2022)</title>
+      <link>https://doi.org/10.18718/81781.71</link>
+      <guid isPermaLink="false">10.18718/81781.71</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Journal of Comments and Replications in Economics</category>
+      <description>Nicholas Rivers, Matt Woerman, Kareman Yassin · Journal of Comments and Replications in Economics</description>
+    </item>
     <item>
       <title>Giving in Dictator Games When the Recipient is a Charity. A Reply to Neumann and von Blanckenburg (Journal of Comments and Replications in Economics, 2026)</title>
       <link>https://doi.org/10.18718/81781.70</link>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 16 Jun 2025 12:00:00 +0000</pubDate>
       <category>Journal of Comments and Replications in Economics</category>
       <description>Svenja Flechtner, Torsten Heinrich · Journal of Comments and Replications in Economics</description>
-    </item>
-    <item>
-      <title>Does Education Improve Cognitive Performance Four Decades After School Completion? A Replication Study of Nicole Schneeweis, Vegard Skirbekk and Rudolf Winter-Ebmer (Demography, 2014)</title>
-      <link>https://doi.org/10.18718/81781.41</link>
-      <guid isPermaLink="false">10.18718/81781.41</guid>
-      <pubDate>Mon, 05 May 2025 12:00:00 +0000</pubDate>
-      <category>Journal of Comments and Replications in Economics</category>
-      <description>Beatrice Baaba Tawiah, Valentin Schiele · Journal of Comments and Replications in Economics</description>
     </item>
   </channel>
 </rss>
