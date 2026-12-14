@@ -177,18 +177,6 @@
    "type": null
   },
   {
-   "journal": "jcre",
-   "title": "Approaching the Hot Hand with a Cool Head. A Comment on Xu and Harvey (Cognition, 2014)",
-   "authors": [
-    "Barna Bakó",
-    "Máté Csaba Sándor"
-   ],
-   "date": "2026-08-21",
-   "doi": "10.18718/81781.63",
-   "url": "https://doi.org/10.18718/81781.63",
-   "type": null
-  },
-  {
    "journal": "r2",
    "title": "Reproduction and Replication of an Adversarial Stylometry Experiment",
    "authors": [
@@ -296,20 +284,6 @@
   },
   {
    "journal": "jcre",
-   "title": "Schooling and Labor Market Consequences of School Construction in Indonesia. A Reply to Roodman (Journal of Comments and Replications in Economics, 2026)",
-   "authors": [
-    "Esther Duflo",
-    "Allan Hsiao",
-    "Mikey Jarrell",
-    "Nathan Lazarus"
-   ],
-   "date": "2026-04-07",
-   "doi": "10.18718/81781.57",
-   "url": "https://doi.org/10.18718/81781.57",
-   "type": null
-  },
-  {
-   "journal": "jcre",
    "title": "Schooling and Labor Market Consequences of School Construction in Indonesia. A Comment on Duflo (American Economic Review, 2001)",
    "authors": [
     "David Roodman"
@@ -391,17 +365,6 @@
    "date": "2026-03-05",
    "doi": "10.18718/81781.55",
    "url": "https://doi.org/10.18718/81781.55",
-   "type": null
-  },
-  {
-   "journal": "jcre",
-   "title": "Large-Scale Education Reform in General Equilibrium: Regression Discontinuity Evidence from India. A Replication Study of Khanna (Journal of Political Economy, 2023)",
-   "authors": [
-    "David Roodman"
-   ],
-   "date": "2026-03-05",
-   "doi": "10.18718/81781.54",
-   "url": "https://doi.org/10.18718/81781.54",
    "type": null
   },
   {
@@ -834,19 +797,6 @@
    "date": "2024-04-02",
    "doi": "10.18718/81781.33",
    "url": "https://doi.org/10.18718/81781.33",
-   "type": null
-  },
-  {
-   "journal": "jcre",
-   "title": "Market Access and Quality Upgrading: Evidence from Four Field Experiments. A Replication Study of Bold et al. (American Economic Review, 2022)",
-   "authors": [
-    "Ryan McWay",
-    "Karim Nchare",
-    "Pu Sun"
-   ],
-   "date": "2024-03-12",
-   "doi": "10.18718/81781.32",
-   "url": "https://doi.org/10.18718/81781.32",
    "type": null
   },
   {
@@ -2358,17 +2308,6 @@
    "type": "Replication"
   },
   {
-   "journal": "jcre",
-   "title": "The Relationship between Government and Private Consumption. A Replication Study of Fiorito & Kollintzas (European Economic Review, 2004)",
-   "authors": [
-    "Zhongchen Song"
-   ],
-   "date": "2022-02-15",
-   "doi": "10.18718/81781.23",
-   "url": "https://doi.org/10.18718/81781.23",
-   "type": null
-  },
-  {
    "journal": "rescience-c",
    "title": "[Re] The Evolution of Virulence in Pathogens with Vertical and Horizontal Transmission",
    "authors": [
@@ -3644,17 +3583,6 @@
    "doi": "10.5281/zenodo.1289889",
    "url": "https://doi.org/10.5281/zenodo.1289889",
    "type": "Replication"
-  },
-  {
-   "journal": "jcre",
-   "title": "Inflation and Broadband Revisited: Evidence from an OECD Panel. A replication study of Yi and Choi (Journal of Policy Modeling, 2005)",
-   "authors": [
-    "Klaus Friesenbichler"
-   ],
-   "date": "2018-05-15",
-   "doi": "10.18718/81781.5",
-   "url": "https://doi.org/10.18718/81781.5",
-   "type": null
   },
   {
    "journal": "rescience-c",
